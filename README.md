@@ -107,7 +107,7 @@ Environment variables are read from `.env` (see `.env.example`):
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repo-url> fleet_router
+git clone https://github.com/FranckyU/fleet_router.git
 cd fleet_router
 ```
 
